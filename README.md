@@ -37,22 +37,22 @@ My current technical focus areas are **Networking (CCNA), MikroTik , Windows Ser
 ## 🛠️ Technical Skills
 
 ### Networking
-- CCNA - Routing & Switching - VLAN Segmentation and Inter-VLAN Routing - OSPF and BGP Fundamentals - GRE VPN - NAT/PAT and ACL - IPv4/IPv6 Subnetting - SSH and Network Troubleshooting
+- CCNA , Routing & Switching , VLAN Segmentation and Inter-VLAN Routing , OSPF and BGP Fundamentals , GRE VPN , NAT/PAT and ACL , IPv4/IPv6 Subnetting , SSH and Network Troubleshooting
 
 ### MikroTik & ISP Infrastructure
-- MikroTik RouterOS - Queues and Bandwidth Management - OLT and ONU Systems - Network Diagnostics - Infrastructure Troubleshooting
+- MikroTik RouterOS , Queues and Bandwidth Management , OLT and ONU Systems , Network Diagnostics , Infrastructure Troubleshooting
 
 ### Windows Server Administration
-- Windows Server 2016, 2019, and 2022 - Active Directory Domain Services (AD DS) - Domain Controller and Additional Domain Controller - DNS and DHCP - Group Policy (GPO) and Organizational Units (OU) - Remote Desktop (RDP) Configuration - SMB File Sharing and Identity Management
+- Windows Server 2016, 2019, and 2022 , Active Directory Domain Services (AD DS) , Domain Controller and Additional Domain Controller , DNS and DHCP , Group Policy (GPO) and Organizational Units (OU) , Remote Desktop (RDP) Configuration , SMB File Sharing and Identity Management
 
 ### Linux & Operating Systems
-- Linux Fundamentals and Administration - Ubuntu - Kali Linux
+- Linux Fundamentals and Administration , Ubuntu , Kali Linux
 
 ### Tools & Platforms
-- Cisco Packet Tracer - VMware Workstation - Git and GitHub - Microsoft Office -VS Code 
+- Cisco Packet Tracer , VMware Workstation , Git and GitHub , VS Code , Microsoft Office  
 
 ### Programming Fundamentals
-- C - C++ - Java - JavaScript
+- C , C++ , Java , JavaScript
 
 ## 🚀 Projects & Practical Labs
 
@@ -89,13 +89,7 @@ Built and practiced a Windows Server domain environment.
 
 Practicing networking concepts through hands-on labs and configuration documentation.
 
-- VLANs and Inter-VLAN Routing
-- Static and Dynamic Routing
-- OSPF
-- ACL
-- NAT/PAT
-- GRE Tunneling
-- Router and Switch Management
+- VLANs and Inter-VLAN Routing , Static and Dynamic Routing , OSPF , ACL , NAT/PAT , GRE Tunneling , Router and Switch Management
 
 🔗 **Explore my repositories:** [GitHub Profile](https://github.com/irfan-ahmmed-sayam/CCNA-In-25-Days)
 
