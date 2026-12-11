@@ -43,7 +43,7 @@ My current technical focus areas are **Networking (CCNA), MikroTik , Windows Ser
 - MikroTik RouterOS , Queues and Bandwidth Management , OLT and ONU Systems , Network Diagnostics , Infrastructure Troubleshooting
 
 ### Windows Server Administration
-- Windows Server 2016, 2019, and 2022 , Active Directory Domain Services (AD DS) , Domain Controller and Additional Domain Controller , DNS and DHCP , Group Policy (GPO) and Organizational Units (OU) , Remote Desktop (RDP) Configuration , SMB File Sharing and Identity Management
+- Windows Server 2016, 2019, and 2022 , Active Directory Domain Services (AD DS) , Domain Controller and Additional Domain Controller , DNS and DHCP , Group Policy (GPO) and Organizational Units (OU) , Remote Desktop (RDP) Configuration , SMB File Sharing and Identity Management , File Folder Permission , FSRM , DAC , Password Policy 
 
 ### Linux & Operating Systems
 - Linux Fundamentals and Administration , Ubuntu , Kali Linux
